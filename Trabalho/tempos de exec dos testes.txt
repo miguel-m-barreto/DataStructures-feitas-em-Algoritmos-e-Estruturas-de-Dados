@@ -1,0 +1,30 @@
+TEMPO DE CADA TESTE
+
+OUT 1
+System millisec time: 59
+    System sec time: 0.0595772
+
+OUT 2
+System millisec time: 50
+    System sec time: 0.0506591
+
+OUT 3
+System millisec time: 51
+    System sec time: 0.0517915
+
+OUT 4 //"PESADO" CHECKAR PQ
+System millisec time: 71
+    System sec time: 0.071534801
+
+OUT 5 //CHECKAR
+System millisec time: 64
+    System sec time: 0.0642165
+
+OUT 6 //CHECKAR
+System millisec time: 63
+    System sec time: 0.063689501
+
+
+TOTAL
+System millisec time: 358
+    System sec time: 0.358

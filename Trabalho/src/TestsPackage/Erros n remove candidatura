@@ -1,0 +1,27 @@
+IQ quarto-g1-2 gerente1
+residencia do gerente1
+universidade1
+localidade da residencia1
+2
+quarto na residencia do gerente1
+
+IC estudante1 quarto-g1-2
+
+IC estudante2 quarto-g1-2
+
+LC quarto-g1-2 gerente1
+
+DQ quarto-g1-2
+
+LC quarto-g1-2 gerente1
+
+DQ quarto-g1-2
+
+LC quarto-g1-2 gerente1
+
+AC quarto-g1-2 gerente1 estudante1 //devia apagar tudo? ou fica a candidatura que foi aceite?
+/*estudante2 nomeEstudante2 universidade2
+  estudante1 nomeEstudante1 universidade1
+*/ nao removeu a candidatura do 2, pq?
+
+LC quarto-g1-2 gerente1
